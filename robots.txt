@@ -1,0 +1,5 @@
+# Crawling is allowed on purpose: Google must be able to fetch pages
+# to see their "noindex" tag and drop them from the index.
+# Blocking crawling here would leave old URLs stuck in search results.
+User-agent: *
+Allow: /
