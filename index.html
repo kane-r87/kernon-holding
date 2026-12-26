@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow, noarchive">
+<title>KERN.ON · Under construction</title>
+<meta name="description" content="KERN.ON is currently under construction.">
+<style>
+  :root { --night:#0B0F0E; --lime:#DFFF00; --text:#EDEDEA; --muted:#8A918E; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body {
+    background:var(--night); color:var(--text);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    display:flex; flex-direction:column; min-height:100vh;
+    padding: clamp(24px, 5vw, 64px);
+  }
+  .bar { height:6px; width:72px; background:var(--lime); margin-bottom:28px; }
+  .mark { font-weight:800; letter-spacing:.06em; font-size:clamp(20px,2.4vw,26px); }
+  .mark span { color:var(--lime); }
+  main { flex:1; display:flex; flex-direction:column; justify-content:center; max-width:760px; }
+  .tag {
+    display:inline-block; font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size:13px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--night); background:var(--lime); padding:6px 10px; margin-bottom:24px; align-self:flex-start;
+  }
+  h1 { font-size:clamp(40px,7.5vw,88px); line-height:.95; letter-spacing:-.02em; font-weight:800; margin-bottom:24px; }
+  p { font-size:clamp(17px,1.6vw,20px); line-height:1.55; color:var(--muted); max-width:560px; }
+  p + p { margin-top:14px; }
+  footer { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size:12px; color:var(--muted); letter-spacing:.08em; margin-top:40px; }
+</style>
+</head>
+<body>
+  <div class="bar" aria-hidden="true"></div>
+  <div class="mark">KERN<span>.</span>ON</div>
+  <main>
+    <div class="tag">Under construction</div>
+    <h1>We're rebuilding.</h1>
+    <p>KERN.ON, the guide to what's on across Cornwall, is offline while we work on what comes next.</p>
+    <p>Event listings, promo videos and promoter tools are paused for now. Thanks to everyone who listed, shared and showed up.</p>
+  </main>
+  <footer>KERN.ON · CORNWALL · BACK SOON</footer>
+</body>
+</html>
